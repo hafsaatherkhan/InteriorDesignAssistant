@@ -45,3 +45,8 @@ Built as a solo project with a design-first approach using FastAPI and Google's 
 
 ---
 
+## Developer
+
+**Hafsa Ather Khan**
+BS Software Engineering — SSUET, Karachi
+[GitHub](https://github.com/hafsaatherkhan) · [LinkedIn](https://linkedin.com/in/hafsa-ather-khan)
